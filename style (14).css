@@ -1,0 +1,55 @@
+body {
+font-family: Arial, sans-serif;
+margin: 0;
+background-color: #f4f4f9;
+color: #333;
+}
+
+header {
+background-color: #39276b;
+color: white;
+text-align: center;
+padding: 25px;
+}
+
+nav {
+background-color: #211644;
+padding: 15px;
+text-align: center;
+}
+
+nav a {
+color: white;
+text-decoration: none;
+margin: 15px;
+}
+
+section {
+background-color: white;
+margin: 20px;
+padding: 20px;
+border-radius: 8px;
+}
+
+h2 {
+color: #39276b;
+}
+
+img {
+width: 300px;
+height: 200px;
+object-fit: cover;
+border-radius: 8px;
+}
+
+video {
+width: 400px;
+max-width: 100%;
+}
+
+footer {
+background-color: #211644;
+color: white;
+text-align: center;
+padding: 15px;
+}

@@ -1,0 +1,22 @@
+Practical Number: 13
+Name: Jainish Matta
+Roll Number: 2610990683
+Aim: Design a product/service card layout using margins, padding, borders, backgrounds, width, height, and the CSS box-sizing property.
+
+Description:
+This practical focuses on cSS box model, margins, padding, borders, backgrounds, dimensions, and box-sizing.
+
+Concept Used:
+CSS box model, margins, padding, borders, backgrounds, dimensions, and box-sizing.
+
+Tools:
+HTML5 webpage and a web browser (as applicable to the practical).
+
+How to Use:
+1. Open the Practical_13 folder.
+2. Keep Practical_13.html and style.css in the same folder if the CSS file is present.
+3. Open Practical_13.html in a web browser to view the webpage.
+4. Test the webpage elements and interactions described in the practical aim.
+
+Output:
+A browser-rendered webpage titled “Product and Service Cards” is displayed with the content and functionality defined by the practical's supplied HTML. The page styling is loaded from the external style.css file.

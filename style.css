@@ -1,0 +1,137 @@
+* {
+box-sizing: border-box;
+font-family: Arial, sans-serif;
+}
+body {
+margin: 0;
+background-color: #f4f6f9;
+color: #222;
+line-height: 1.6;
+}
+/* Skip Navigation Link */
+.skip-link {
+position: absolute;
+left: -9999px;
+top: 10px;
+background: white;
+padding: 10px;
+z-index: 100;
+}
+.skip-link:focus {
+left: 10px;
+}
+/* Header */
+header {
+background-color: #243b64;
+color: white;
+text-align: center;
+padding: 20px;
+}
+header img {
+width: 80px;
+height: 80px;
+object-fit: contain;
+}
+/* Navigation */
+nav {
+background-color: #172b4d;
+padding: 15px;
+text-align: center;
+}
+nav a {
+color: white;
+text-decoration: none;
+margin: 12px;
+padding: 8px;
+display: inline-block;
+}
+nav a:hover,
+nav a:focus {
+background-color: #405d91;
+text-decoration: underline;
+}
+/* Keyboard Focus */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+outline: 3px solid #e09b00;
+outline-offset: 3px;
+}
+main {
+width: 85%;
+margin: 25px auto;
+}
+section {
+background-color: white;
+padding: 22px;
+margin-bottom: 20px;
+border-radius: 8px;
+}
+h2 {
+color: #243b64;
+}
+/* Dashboard */
+.cards {
+display: flex;
+gap: 20px;
+flex-wrap: wrap;
+}
+article {
+background-color: #e8effa;
+padding: 18px;
+flex: 1;
+min-width: 180px;
+border-radius: 8px;
+}
+/* Buttons */
+button {
+background-color: #243b64;
+color: white;
+border: none;
+padding: 12px 20px;
+border-radius: 5px;
+cursor: pointer;
+}
+button:hover {
+background-color: #405d91;
+}
+/* Accessible Form */
+label {
+display: block;
+margin-top: 15px;
+font-weight: bold;
+}
+input, select, textarea {
+width: 100%;
+padding: 12px;
+margin-top: 5px;
+border: 1px solid #777;
+border-radius: 5px;
+}
+.help-text {
+font-size: 14px;
+color: #555;
+}
+#feedbackMessage {
+color: #176b35;
+font-weight: bold;
+margin-top: 15px;
+}
+/* Footer */
+footer {
+background-color: #172b4d;
+color: white;
+text-align: center;
+padding: 18px;
+}
+@media (max-width: 600px) {
+main {
+width: 92%;
+}
+nav a {
+display: block;
+margin: 5px;
+}
+}

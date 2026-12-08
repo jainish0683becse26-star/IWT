@@ -1,0 +1,34 @@
+Practical Number: 23
+Name: Jainish Matta
+Roll Number: 2610990683
+Aim: Perform maintenance of the deployed website by updating webpage content, checking and correcting broken links, validating HTML and CSS, and verifying accessibility and responsive behavior across different screen sizes.
+
+Description:
+This practical focuses on website maintenance, broken-link checking, HTML/CSS validation, accessibility checks, and responsive testing.
+
+Concept Used:
+Website maintenance, broken-link checking, HTML/CSS validation, accessibility checks, and responsive testing.
+
+Tools:
+Google Chrome, GitHub, W3C HTML Validator, W3C CSS Validator, browser, Device Toolbar.
+
+How to Use:
+Open the deployed website using its published URL in a web browser.
+Open the website's GitHub repository and locate the required HTML and CSS files.
+Update the webpage content by modifying text, headings, images or other elements.
+Check all navigation links and hyperlinks to identify broken or incorrect links.
+Correct broken links by updating their href attributes with valid URLs or section IDs.
+Open the website using Google Chrome and press F12 to open Developer Tools.
+Inspect the webpage using the Elements tab to identify HTML and CSS issues.
+Validate the HTML code using the W3C HTML Validator.
+Validate the CSS code using the W3C CSS Validator.
+Check accessibility by ensuring images have alternative text, proper heading structure and readable colour contrast.
+Test responsive behaviour using the Device Toolbar in Developer Tools (Ctrl + Shift + M).
+Check the webpage at different screen sizes, such as mobile, tablet and desktop.
+Correct alignment, overflow and responsiveness issues using CSS media queries.
+Save the updated files and upload them to the GitHub repository.
+Commit the changes and push them to the deployed branch.
+Open the deployed website again and verify that all updates are successfully reflected.
+
+Output:
+A browser-rendered webpage titled “Amazon” is displayed with the content and functionality defined by the practical's supplied HTML. The page styling is loaded from the external style.css file.

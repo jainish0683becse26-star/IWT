@@ -1,0 +1,22 @@
+Practical Number: 8
+Name: Jainish Matta
+Roll Number: 2610990683
+Aim: Prepare an online college course webpage using suitable meta tags, favicon, page title, semantic elements, headings, and basic SEO practices.
+
+Description:
+This practical focuses on hTML5 metadata, page title, favicon, semantic elements, headings, and basic search-engine optimization.
+
+Concept Used:
+HTML5 metadata, page title, favicon, semantic elements, headings, and basic search-engine optimization.
+
+Tools:
+HTML5 webpage and a web browser (as applicable to the practical).
+
+How to Use:
+1. Open the Practical_8 folder.
+2. Keep Practical_8.html and style.css in the same folder if the CSS file is present.
+3. Open Practical_8.html in a web browser to view the webpage.
+4. Test the webpage elements and interactions described in the practical aim.
+
+Output:
+A browser-rendered webpage titled “Online College Courses | ABC College” is displayed with the content and functionality defined by the practical's supplied HTML. The page styling is loaded from the external style.css file.

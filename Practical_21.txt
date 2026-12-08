@@ -1,0 +1,22 @@
+Practical Number: 21
+Name: Jainish Matta
+Roll Number: 2610990683
+Aim: A responsive college event webpage contains multiple images, CSS files, and media resources. Test the webpage on different browsers and screen sizes, identify compatibility issues, and optimize its images, CSS, and media resources to improve loading performance.
+
+Description:
+This practical focuses on cross-browser testing, responsive testing, and optimization of images, CSS, and media resources.
+
+Concept Used:
+Cross-browser testing, responsive testing, and optimization of images, CSS, and media resources.
+
+Tools:
+Google Chrome, browser, Device Toolbar.
+
+How to Use:
+1. Open the Practical_21 folder.
+2. Keep Practical_21.html and style.css in the same folder if the CSS file is present.
+3. Open Practical_21.html in a web browser to view the webpage.
+4. Test the webpage elements and interactions described in the practical aim.
+
+Output:
+A browser-rendered webpage titled “College Event - Tech Fest 2026” is displayed with the content and functionality defined by the practical's supplied HTML. The page styling is loaded from the external style.css file.

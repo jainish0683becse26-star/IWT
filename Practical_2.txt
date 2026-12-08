@@ -1,0 +1,22 @@
+Practical Number: 2
+Name: Jainish Matta
+Roll Number: 2610990683
+Aim: Create a basic HTML5 webpage for a personal profile demonstrating the HTML5 document structure, headings, paragraphs, text formatting, comments, and hyperlinks.
+
+Description:
+This practical focuses on hTML5 document structure, headings, paragraphs, text-formatting tags, HTML comments, and hyperlinks.
+
+Concept Used:
+HTML5 document structure, headings, paragraphs, text-formatting tags, HTML comments, and hyperlinks.
+
+Tools:
+HTML5.
+
+How to Use:
+1. Open the Practical_2 folder.
+2. Keep Practical_2.html and style.css in the same folder if the CSS file is present.
+3. Open Practical_2.html in a web browser to view the webpage.
+4. Test the webpage elements and interactions described in the practical aim.
+
+Output:
+A browser-rendered webpage titled “My Personal Profile” is displayed with the content and functionality defined by the practical's supplied HTML. No separate CSS file is required for this practical.

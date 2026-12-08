@@ -1,0 +1,22 @@
+Practical Number: 18
+Name: Jainish Matta
+Roll Number: 2610990683
+Aim: Develop a Web Page Layout using Bootstrap Grid System and Utility Classes
+
+Description:
+This practical focuses on bootstrap grid system and utility classes.
+
+Concept Used:
+Bootstrap grid system and utility classes.
+
+Tools:
+Bootstrap.
+
+How to Use:
+1. Open the Practical_18 folder.
+2. Keep Practical_18.html and style.css in the same folder if the CSS file is present.
+3. Open Practical_18.html in a web browser to view the webpage.
+4. Test the webpage elements and interactions described in the practical aim.
+
+Output:
+A browser-rendered webpage titled “Bootstrap Layout” is displayed with the content and functionality defined by the practical's supplied HTML. No separate CSS file is required for this practical.

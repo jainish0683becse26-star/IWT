@@ -1,0 +1,22 @@
+Practical Number: 7
+Name: Jainish Matta
+Roll Number: 2610990683
+Aim: Enhance the student registration form by implementing HTML5 validation using required, pattern, min, max, min. length, max. length, email, and other appropriate attributes.
+
+Description:
+This practical focuses on hTML5 form validation using required, pattern, min, max, minlength, maxlength, and email attributes.
+
+Concept Used:
+HTML5 form validation using required, pattern, min, max, minlength, maxlength, and email attributes.
+
+Tools:
+HTML5.
+
+How to Use:
+1. Open the Practical_7 folder.
+2. Keep Practical_7.html and style.css in the same folder if the CSS file is present.
+3. Open Practical_7.html in a web browser to view the webpage.
+4. Test the webpage elements and interactions described in the practical aim.
+
+Output:
+A browser-rendered webpage titled “Student Registration Form” is displayed with the content and functionality defined by the practical's supplied HTML. The page styling is loaded from the external style.css file.

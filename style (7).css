@@ -1,0 +1,131 @@
+/* General Styling */
+* {
+box-sizing: border-box;
+}
+body {
+margin: 0;
+font-family: Arial, sans-serif;
+background-color: #f4f4f4;
+}
+/* Header */
+header {
+background-color: #17202a;
+color: white;
+text-align: center;
+padding: 25px;
+}
+/* Keyframe Animation */
+header h1 {
+animation: slide 2s ease-in-out;
+}
+/* Navigation */
+nav {
+background-color: #2874a6;
+padding: 15px;
+text-align: center;
+}
+nav a {
+color: white;
+text-decoration: none;
+margin: 15px;
+transition: color 0.4s;
+}
+nav a:hover {
+color: yellow;
+}
+/* Main Heading */
+.heading {
+text-align: center;
+color: #17202a;
+animation: fade 2s ease-in;}
+/* Product Container */
+.product-container {
+display: flex;
+justify-content: center;
+flex-wrap: wrap;
+gap: 25px;
+padding: 30px;
+}
+/* Product Cards */
+.product-card {
+background-color: white;
+width: 280px;
+padding: 20px;
+border-radius: 12px;
+text-align: center;
+box-shadow: 0 3px 10px gray;
+/* Transition */
+transition: transform 0.5s, box-shadow 0.5s;
+}
+/* Transform and Transition */
+.product-card:hover {
+transform: translateY(-12px) scale(1.03);
+box-shadow: 0 8px 20px gray;
+}
+/* Product Images */
+.product-card img {
+width: 100%;
+height: 160px;
+object-fit: cover;
+/* Transition */
+transition: transform 0.5s;
+}
+/* Image Transform */
+.product-card img:hover {
+transform: scale(1.1) rotate(3deg);
+}
+/* Product Details */
+.product-card h3 {
+color: #2874a6;
+}
+.product-card h4 {
+color: green;
+}
+/* Buttons */
+button {
+background-color: #2874a6;
+color: white;
+border: none;
+padding: 12px 25px;
+border-radius: 6px;
+cursor: pointer;
+/* Transition */
+transition: background-color 0.4s,
+transform 0.4s;
+}
+/* Button Hover Effect */
+button:hover {
+background-color: #154360;
+transform: scale(1.1);
+}
+/* Button Click Effect */
+button:active {
+transform: scale(0.95);
+}
+/* Keyframe Animations */
+@keyframes slide {
+from {
+transform: translateX(-100px);
+opacity: 0;
+}
+to {
+transform: translateX(0);
+opacity: 1;
+}
+}
+@keyframes fade {
+from {
+opacity: 0;
+}
+to {
+opacity: 1;
+}
+}
+/* Footer */
+footer {
+background-color: #17202a;
+color: white;
+text-align: center;
+padding: 15px;
+margin-top: 30px;
+}

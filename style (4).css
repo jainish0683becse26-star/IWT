@@ -1,0 +1,88 @@
+/* General Styling */
+* {
+box-sizing: border-box;
+}
+body {
+margin: 0;
+font-family: Arial, sans-serif;
+background-color: #fff8f0;
+}
+/* Header */
+header {
+background-color: #e67e22;
+color: white;
+text-align: center;
+padding: 20px;
+}
+/* Main Heading */
+.heading {
+text-align: center;
+color: #a04000;
+margin: 30px;
+}
+/* Flexbox Container */
+.menu-container {
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: stretch;
+flex-wrap: wrap;
+gap: 25px;
+padding: 20px;
+}
+/* Food Cards */
+.food-card {
+background-color: white;
+width: 250px;
+padding: 15px;
+border-radius: 10px;
+text-align: center;
+box-shadow: 0 2px 8px gray;
+
+flex-grow: 1;
+flex-shrink: 1;
+flex-basis: 220px;
+}
+/* Food Images */
+.food-card img {
+width: 100%;
+height: 150px;
+object-fit: cover;
+border-radius: 8px;
+}
+/* Food Names */
+.food-card h3 {
+color: #d35400;
+}
+/* Food Prices */
+.food-card h4 {
+color: green;
+}
+/* Buttons */
+button {
+background-color: #e67e22;
+color: white;
+border: none;
+padding: 10px 20px;
+border-radius: 5px;
+cursor: pointer;
+}
+/* Footer */
+footer {
+background-color: #333;
+color: white;
+text-align: center;
+padding: 15px;
+margin-top: 30px;
+}
+/* Responsive Design */
+@media (max-width: 600px) {
+.menu-container {
+flex-direction: column;
+align-items: center;
+}
+.food-card {
+width: 90%;
+flex: none;
+}
+}

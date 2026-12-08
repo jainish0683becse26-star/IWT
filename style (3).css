@@ -1,0 +1,63 @@
+/* Universal Selector */
+* { box-sizing: border-box;
+}
+/* Body Styling */
+body {
+background-color: #eaf2f8;
+font-family: Arial, sans-serif;
+margin: 0;
+padding: 20px;
+}
+/* Main Heading */
+h1 {
+text-align: center;
+color: #1a5276;
+margin-bottom: 30px;
+}
+/* Card Container */
+.card-container {
+display: flex;
+justify-content: center;
+gap: 25px;
+flex-wrap: wrap;
+}
+/* Individual Card */
+.card {
+background-color: white;
+width: 280px;
+height: 400px;
+border: 2px solid #3498db;
+border-radius: 12px;
+margin: 10px;
+padding: 20px;
+text-align: center;
+}
+/* Card Image */
+.card img {
+width: 150px;
+height: 120px;
+border: 1px solid gray;
+}
+/* Card Heading */
+.card h2 {
+color: #21618c;
+}
+/* Card Description */
+.card p {
+color: #555;
+line-height: 1.5;
+}
+/* Price */
+.card h3 {
+color: green;
+}
+/* Button */
+button {
+background-color: #2874a6;
+color: white;
+border: none;
+padding: 10px 20px;
+margin-top: 10px;
+border-radius: 5px;
+cursor: pointer;
+}

@@ -1,0 +1,51 @@
+/* Element Selector */
+body {
+font-family: Arial, sans-serif;
+background-color: #eaf2f8;
+text-align: center;
+color: #333;
+}
+/* Class Selector */
+.profile-card {
+background-color: white;
+width: 60%;
+margin: 30px auto;
+padding: 25px;
+border-radius: 15px;
+}
+/* ID Selector */
+#student-name {
+color: darkblue;
+font-size: 32px;
+}
+/* Attribute Selector */
+a[target="_blank"] {
+color: red;
+text-decoration: none;
+font-weight: bold;
+}
+/* Combined Selector */
+h3, .course {
+color: teal;
+font-weight: bold;
+}
+/* Class Selector */
+.profile-img {
+width: 120px;
+height: 120px;
+border-radius: 50%;
+}
+/* Specificity Demonstration */
+p {
+color: black;
+}
+.info {
+color: green;}
+#college {
+color: blue;
+}
+/* Inheritance */
+.profile-card {
+color: purple;
+font-family: Georgia, serif;
+}

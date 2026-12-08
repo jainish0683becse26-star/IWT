@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>College Student Portal</title>
+
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+<h1>ABC College Student Portal</h1>
+<p>Welcome to Your Academic Dashboard</p>
+</header>
+
+<nav>
+<a href="#home">Home</a>
+<a href="#profile">My Profile</a>
+<a href="#courses">Courses</a>
+<a href="#announcements">Announcements</a>
+<a href="#feedback">Feedback</a>
+</nav>
+
+<main>
+
+<!-- Home Section -->
+<section id="home">
+<h2>Student Dashboard</h2>
+<p>Welcome, Student! Here is your academic overview.</p>
+
+<div class="cards">
+<div class="card">
+<h3>Attendance</h3>
+<p>85%</p>
+</div>
+
+<div class="card">
+<h3>Enrolled Courses</h3>
+<p>5 Courses</p>
+</div>
+
+<div class="card">
+<h3>Assignments</h3>
+<p>3 Pending</p>
+</div>
+</div>
+
+<br>
+<button onclick="showMessage('Dashboard opened successfully!')">
+View Dashboard
+</button>
+<p id="dashboardMessage" aria-live="polite"></p>
+</section>
+
+<!-- Profile Section -->
+<section id="profile">
+<h2>Student Profile</h2>
+<p><b>Name:</b> Rahul Sharma</p>
+<p><b>Roll Number:</b> 101</p>
+<p><b>Department:</b> Computer Science</p>
+<p><b>Email:</b> rahul@example.com</p>
+
+<br>
+<button onclick="alert('Profile details opened!')">
+View Profile
+</button>
+</section>
+
+<!-- Courses Section -->
+<section id="courses">
+<h2>My Courses</h2>
+<ul>
+<li>Web Technology</li>
+<li>Programming in C</li>
+<li>Mathematics</li>
+<li>Computer Networks</li>
+<li>Database Management</li>
+</ul>
+</section>
+
+<!-- Announcements Section -->
+<section id="announcements">
+<h2>Latest Announcements</h2>
+<p>1. Mid-semester examinations begin next month.</p>
+<p>2. Submit pending assignments before Friday.</p>
+<p>3. College fest registration is now open.</p>
+</section>
+
+<!-- Feedback Form -->
+<section id="feedback">
+<h2>Student Feedback Form</h2>
+
+<form onsubmit="submitFeedback(event)">
+
+<label for="name">Student Name:</label>
+<input type="text" id="name"
+placeholder="Enter your name" required>
+
+<label for="email">Email Address:</label>
+<input type="email" id="email"
+placeholder="Enter your email" required>
+
+<label for="rating">Rate Your Experience:</label>
+<select id="rating" required>
+<option value="">Select Rating</option>
+<option>Excellent</option>
+<option>Good</option>
+<option>Average</option>
+<option>Poor</option>
+</select>
+
+<label for="comments">Your Feedback:</label>
+<textarea id="comments" rows="4"
+placeholder="Write your feedback..."
+required></textarea>
+
+<br><br>
+<button type="submit">Submit Feedback</button>
+</form>
+
+<p id="message" aria-live="polite"></p>
+</section>
+
+</main>
+
+<footer>
+<p>&copy; 2026 ABC College. All Rights Reserved.</p>
+<p>Student Portal | Contact: info@abccollege.com</p>
+</footer>
+
+<script>
+function showMessage(message) {
+document.getElementById("dashboardMessage").textContent = message;
+}
+
+function submitFeedback(event) {
+event.preventDefault();
+
+document.getElementById("message").textContent =
+"Thank you! Your feedback has been submitted successfully.";
+
+event.target.reset();
+}
+</script>
+
+</body>
+</html>

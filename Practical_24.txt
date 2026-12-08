@@ -1,0 +1,39 @@
+Practical Number: 24
+Name: Jainish Matta
+Roll Number: 2610990683
+Aim: Develop and deploy a complete responsive website integrating HTML5, CSS3, Bootstrap, testing, optimization, and deployment techniques as a mini project.
+
+Description:
+This practical focuses on integration of HTML5, CSS3, Bootstrap, responsive design, testing, optimization, and GitHub Pages deployment.
+
+Concept Used:
+Integration of HTML5, CSS3, Bootstrap, responsive design, testing, optimization, and GitHub Pages deployment.
+
+Tools:
+Web browser, Google Chrome, HTML5, CSS3, Bootstrap, GitHub, GitHub Pages, W3C HTML Validator, W3C CSS Validator, Google PageSpeed Insights, Device Toolbar.
+
+How to Use:
+Testing and Optimization
+Perform the following testing and optimization steps:
+Open index.html in Google Chrome and check whether all sections are displayed correctly.
+Test the navigation links and buttons.
+Open Developer Tools using F12 and check the Console for errors.
+Use the Device Toolbar (Ctrl + Shift + M) to test mobile, tablet and desktop layouts.
+Validate HTML using the W3C HTML Validator.
+Validate CSS using the W3C CSS Validator.
+Compress images and use optimized image formats such as WebP.
+Use lazy loading for images to improve loading performance.
+Test website performance using Google PageSpeed Insights.
+Deployment Procedure
+Create a new public repository named college-mini-project on GitHub.
+Upload index.html, style.css and the images folder.
+Commit all the files to the main branch.
+Open repository Settings.
+Select Pages from the sidebar.
+Under Build and Deployment, select Deploy from a branch.
+Select main and / (root) and click Save.
+Wait for GitHub Pages to publish the website.
+Open the generated website URL and verify the deployment.
+
+Output:
+A browser-rendered webpage titled “ABC College | Official Website” is displayed with the content and functionality defined by the practical's supplied HTML. The page styling is loaded from the external style.css file.

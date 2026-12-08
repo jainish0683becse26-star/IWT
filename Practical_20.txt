@@ -1,0 +1,22 @@
+Practical Number: 20
+Name: Jainish Matta
+Roll Number: 2610990683
+Aim: A college website has been developed using HTML5 and CSS3, but some elements are incorrectly aligned, links are not working, and the webpage contains HTML and CSS errors. Identify and correct the errors using Browser Developer Tools and validate the corrected HTML and CSS code.
+
+Description:
+This practical focuses on browser Developer Tools, debugging HTML/CSS errors, and correcting webpage layout and links.
+
+Concept Used:
+Browser Developer Tools, debugging HTML/CSS errors, and correcting webpage layout and links.
+
+Tools:
+Google Chrome, Browser Developer Tools, Network tab, HTML5, CSS3, browser.
+
+How to Use:
+1. Open the Practical_20 folder.
+2. Keep Practical_20.html and style.css in the same folder if the CSS file is present.
+3. Open Practical_20.html in a web browser to view the webpage.
+4. Test the webpage elements and interactions described in the practical aim.
+
+Output:
+A browser-rendered webpage titled “College Website” is displayed with the content and functionality defined by the practical's supplied HTML. The page styling is loaded from the external style.css file.

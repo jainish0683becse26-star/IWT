@@ -1,0 +1,111 @@
+/* General Styling */
+* {
+box-sizing: border-box;
+}
+body {
+margin: 0;
+font-family: Arial, sans-serif;
+background-color: #fff8f0;
+}
+/* Header */
+header {
+background-color: #5d4037;
+color: white;
+text-align: center;
+padding: 25px;
+}
+/* Navigation */
+nav {
+background-color: #8d6e63;
+padding: 15px;
+text-align: center;
+}
+nav a {
+color: white;
+text-decoration: none;
+margin: 15px;
+}
+/* Pseudo-class: Hover */
+nav a:hover {
+color: yellow;
+text-decoration: underline;
+}
+/* Main Heading */
+.heading {
+text-align: center;
+color: #5d4037;
+}
+/* Pseudo-element: ::before */
+.heading::before {
+content: "☕ ";
+}
+/* Pseudo-element: ::after */
+.heading::after {
+content: " ☕";
+}
+/* Menu Container */
+.menu-container {
+display: flex;
+justify-content: center;
+gap: 20px;
+flex-wrap: wrap;
+padding: 20px;
+}
+/* Cards */
+.card {
+background-color: white;
+width: 250px;
+padding: 20px;
+border: 2px solid #a1887f;
+border-radius: 10px;
+text-align: center;
+}
+/* Pseudo-class: Hover */
+.card:hover {
+background-color: #ffe0b2;
+transform: translateY(-5px);
+}
+/* Pseudo-element: ::before */
+.card h3::before {
+content: "★ ";
+color: orange;
+}
+/* Pseudo-class: First Child */
+.card:first-child {
+border: 3px solid brown;
+}
+/* Buttons */
+button {
+background-color: #6d4c41;
+color: white;
+border: none;
+padding: 10px 20px;
+cursor: pointer;
+border-radius: 5px;
+}
+/* Pseudo-class: Hover */
+button:hover {
+background-color: #bf360c;
+}
+/* Pseudo-class: Active */
+button:active {
+background-color: green;
+}
+/* Pseudo-element: After */
+.special::after {
+content: " ❤️";
+}
+/* Pseudo-class: Focus */
+input:focus {
+border: 2px solid brown;
+outline: none;
+background-color: #fff3e0;
+}
+/* Footer */
+footer {
+background-color: #5d4037;
+color: white;
+text-align: center;
+padding: 15px;
+margin-top: 30px;
+}

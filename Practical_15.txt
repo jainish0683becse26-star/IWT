@@ -1,0 +1,22 @@
+Practical Number: 15
+Name: Jainish Matta
+Roll Number: 2610990683
+Aim: A news portal needs to work across mobile phones, tablets, and desktops. Create a responsive webpage using viewport units, relative units, breakpoints, and media queries.
+
+Description:
+This practical focuses on responsive web design using viewport and relative units, breakpoints, and media queries.
+
+Concept Used:
+Responsive web design using viewport and relative units, breakpoints, and media queries.
+
+Tools:
+HTML5 webpage and a web browser (as applicable to the practical).
+
+How to Use:
+1. Open the Practical_15 folder.
+2. Keep Practical_15.html and style.css in the same folder if the CSS file is present.
+3. Open Practical_15.html in a web browser to view the webpage.
+4. Test the webpage elements and interactions described in the practical aim.
+
+Output:
+A browser-rendered webpage titled “Daily News Portal” is displayed with the content and functionality defined by the practical's supplied HTML. The page styling is loaded from the external style.css file.
